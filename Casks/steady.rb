@@ -1,6 +1,6 @@
 cask "steady" do
-  version "1.0"
-  sha256 "b8b427679ef261f313932f8c276c8250960c1e27654ed21c59ed6a88e73e4d7c"
+  version "1.0.1"
+  sha256 "340272c7b2e45b98c7c9ef3aafe9fd9cf6d365d4714d430c07418651bd2faa36"
 
   url "https://github.com/AlexW-F/Steady/releases/download/v#{version}/Steady.app.zip"
   name "Steady"
